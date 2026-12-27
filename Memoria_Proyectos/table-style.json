@@ -1,0 +1,118 @@
+{
+  "document": {
+    "block_prefix": "\n",
+    "block_suffix": "\n",
+    "color": "252",
+    "margin": 2
+  },
+  "block_quote": {
+    "color": "245",
+    "indent": 1,
+    "indent_token": "│ "
+  },
+  "paragraph": {},
+  "list": {
+    "color": "252",
+    "level_indent": 2
+  },
+  "heading": {
+    "block_suffix": "\n",
+    "color": "39",
+    "bold": true
+  },
+  "h1": {
+    "prefix": "█ ",
+    "color": "81",
+    "bold": true
+  },
+  "h2": {
+    "prefix": "▸ ",
+    "color": "75",
+    "bold": true
+  },
+  "h3": {
+    "prefix": "• ",
+    "color": "117",
+    "bold": true
+  },
+  "h4": {
+    "color": "153",
+    "bold": true
+  },
+  "h5": {
+    "color": "250"
+  },
+  "h6": {
+    "color": "245",
+    "italic": true
+  },
+  "text": {},
+  "strikethrough": {
+    "crossed_out": true,
+    "color": "243"
+  },
+  "emph": {
+    "italic": true,
+    "color": "223"
+  },
+  "strong": {
+    "bold": true,
+    "color": "255"
+  },
+  "hr": {
+    "color": "240",
+    "format": "\n────────────────────────────────────────\n"
+  },
+  "item": {
+    "block_prefix": "• "
+  },
+  "enumeration": {
+    "block_prefix": ". ",
+    "color": "110"
+  },
+  "task": {
+    "ticked": "[✓] ",
+    "unticked": "[ ] "
+  },
+  "link": {
+    "color": "81",
+    "underline": true
+  },
+  "link_text": {
+    "color": "117",
+    "bold": true
+  },
+  "image": {
+    "color": "213",
+    "underline": true
+  },
+  "image_text": {
+    "color": "245",
+    "format": "Image: {{.text}} → "
+  },
+  "code": {
+    "prefix": " ",
+    "suffix": " ",
+    "color": "222",
+    "background_color": "236"
+  },
+  "code_block": {
+    "color": "252",
+    "margin": 2,
+    "theme": "catppuccin-mocha"
+  },
+  "table": {
+    "color": "252",
+    "margin": 2
+  },
+  "definition_list": {},
+  "definition_term": {
+    "bold": true,
+    "color": "117"
+  },
+  "definition_description": {
+    "block_prefix": "\n  ↳ "
+  },
+  "html_block": {},
+  "html_span": {}
+}

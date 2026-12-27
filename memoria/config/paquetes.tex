@@ -1,0 +1,57 @@
+% Codificación e idioma
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish, es-tabla]{babel}
+
+% Márgenes y maquetación
+\usepackage[
+    a4paper,
+    top=2.5cm,
+    bottom=2.5cm,
+    left=2.5cm,
+    right=2.5cm
+]{geometry}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+
+% Figuras, tablas y colores
+\usepackage{graphicx}
+\graphicspath{{figuras/}}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage[table]{xcolor}
+
+% Unidades del Sistema Internacional y matemáticas
+\usepackage{amsmath}
+\usepackage{siunitx}
+\sisetup{
+    output-decimal-marker = {,},
+    group-separator = {.},
+    per-mode = symbol
+}
+
+% Código y configuraciones de emuladores
+\usepackage{listings}
+
+% Citas y bibliografía (BibLaTeX + Biber en estilo IEEE)
+\usepackage{csquotes}
+\usepackage[
+    backend=biber,
+    style=ieee,
+    sorting=none
+]{biblatex}
+
+% Glosario de acrónimos (sin dependencias externas de Perl)
+\usepackage[acronym, nomain, toc]{glossaries}
+\makenoidxglossaries
+
+% Hipervínculos (cargar siempre al final)
+\usepackage[hidelinks]{hyperref}

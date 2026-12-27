@@ -1,0 +1,65 @@
+\documentclass[12pt,a4paper,oneside]{report}
+
+% Configuración modular
+\input{config/paquetes}
+\input{config/estilo}
+\input{config/comandos}
+
+% Acrónimos y bibliografía
+\input{frontmatter/acronimos}
+\addbibresource{bibliografia/referencias.bib}
+
+\begin{document}
+
+% ---------------------------------------------------------
+% 1. Portada (sin numeración)
+% ---------------------------------------------------------
+\input{frontmatter/portada}
+
+% ---------------------------------------------------------
+% 2. Preliminares (numeración romana)
+% ---------------------------------------------------------
+\clearpage
+\pagenumbering{roman}
+
+\tableofcontents
+\clearpage
+
+\listoffigures
+\clearpage
+
+\listoftables
+\clearpage
+
+% Resumen ejecutivo justo después de los índices (requisito del enunciado)
+\input{frontmatter/resumen}
+\clearpage
+
+% Glosario de acrónimos
+\printnoidxglossaries
+\clearpage
+
+% ---------------------------------------------------------
+% 3. Cuerpo principal (numeración arábiga)
+% ---------------------------------------------------------
+\pagenumbering{arabic}
+
+\input{capitulos/01_introduccion}
+\input{capitulos/02_estado_del_arte}
+\input{capitulos/03_diseno_cpd}
+\input{capitulos/04_reflexion}
+
+% ---------------------------------------------------------
+% 4. Bibliografía
+% ---------------------------------------------------------
+\clearpage
+\printbibliography[heading=bibintoc, title={Bibliografía}]
+
+% ---------------------------------------------------------
+% 5. Anexos
+% ---------------------------------------------------------
+\appendix
+\input{anexos/A_configuraciones_emuladores}
+\input{anexos/B_recuperacion_termica}
+
+\end{document}

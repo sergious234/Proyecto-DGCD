@@ -1,0 +1,51 @@
+% Paleta de colores sobria (inspiración institucional UHU)
+\definecolor{uhuRojo}{RGB}{150, 20, 40}
+\definecolor{uhuAzul}{RGB}{20, 60, 110}
+\definecolor{grisClaro}{RGB}{245, 246, 248}
+\definecolor{grisTexto}{RGB}{80, 80, 80}
+
+% Interlineado ligeramente cómodo
+\onehalfspacing
+
+% Estilo de cabeceras y pies de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{grisTexto}{\nouppercase{\leftmark}}}
+\fancyhead[R]{\small\textcolor{grisTexto}{Diseño de CPD --- UHU}}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Estilo limpio para páginas de inicio de capítulo
+\fancypagestyle{plain}{
+    \fancyhf{}
+    \fancyfoot[C]{\small\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+
+% Formato de títulos de capítulo
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{uhuAzul}}
+  {\chaptertitlename\ \thechapter}{12pt}{\Huge}
+\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
+
+% Pies de figuras y tablas
+\captionsetup{
+    font=small,
+    labelfont={bf, color=uhuAzul},
+    justification=centering
+}
+
+% Estilo para bloques de configuración (Cisco NX-OS, UCS, Linux, etc.)
+\lstset{
+    backgroundcolor=\color{grisClaro},
+    basicstyle=\ttfamily\footnotesize,
+    breaklines=true,
+    frame=single,
+    rulecolor=\color{gray!40},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    captionpos=b,
+    showstringspaces=false,
+    tabsize=2
+}
